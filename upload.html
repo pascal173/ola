@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Upload Drawings | Ola Gallery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html"><span></span>Ola Gallery</a>
+      <button class="icon-btn menu-btn" type="button" data-menu-toggle aria-expanded="false" aria-label="Open navigation">Menu</button>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" data-auth-link>Login</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle dark mode">Mode</button>
+        <button class="logout-btn" type="button" data-logout>Logout</button>
+      </div>
+    </header>
+    <main data-upload-page>
+      <section class="page-hero compact">
+        <p class="eyebrow">Protected studio area</p>
+        <h1>Add and manage drawings</h1>
+        <p>Uploaded images and edits are saved in this browser with local storage.</p>
+      </section>
+
+      <section class="admin-layout">
+        <form class="panel-form" data-art-form>
+          <img class="upload-preview" data-preview src="assets/art/after-rain.jpg" alt="Drawing preview" />
+          <label>Image<input name="image" type="file" accept="image/*" /></label>
+          <label>Title<input required name="title" type="text" placeholder="Drawing title" /></label>
+          <label>Category
+            <select name="category">
+              <option>Charcoal</option>
+              <option>Ink</option>
+              <option>Pencil</option>
+              <option>Mixed Media</option>
+            </select>
+          </label>
+          <div class="two-fields">
+            <label>Year<input required name="year" type="text" placeholder="2026" /></label>
+            <label>Size<input required name="size" type="text" placeholder="18 x 24 in" /></label>
+          </div>
+          <div class="two-fields">
+            <label>Status
+              <select name="status">
+                <option>Available</option>
+                <option>Reserved</option>
+                <option>Sold</option>
+              </select>
+            </label>
+            <label>Price<input required name="price" type="text" placeholder="NGN 120,000" /></label>
+          </div>
+          <label>Description<textarea required name="description" rows="4" placeholder="Describe the drawing"></textarea></label>
+          <label class="check-row"><input name="featured" type="checkbox" /> Featured on homepage</label>
+          <div class="button-row">
+            <button class="primary-btn" type="submit">Add drawing</button>
+            <button class="ghost-btn" type="button" data-reset-form>Clear</button>
+          </div>
+        </form>
+        <div class="admin-list" data-admin-list></div>
+      </section>
+    </main>
+    <footer>
+      <span>Ola Gallery</span>
+      <span>Original drawings and studies</span>
+      <span>hello@olagallery.art</span>
+    </footer>
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

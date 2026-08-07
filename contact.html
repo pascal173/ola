@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Ola Gallery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html"><span></span>Ola Gallery</a>
+      <button class="icon-btn menu-btn" type="button" data-menu-toggle aria-expanded="false" aria-label="Open navigation">Menu</button>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" data-auth-link>Login</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle dark mode">Mode</button>
+        <button class="logout-btn" type="button" data-logout>Logout</button>
+      </div>
+    </header>
+    <main>
+      <section class="contact-layout">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h1>Ask about a drawing or commission.</h1>
+          <p class="lead">Send a note through the form, or start a direct WhatsApp conversation for faster availability checks.</p>
+          <a class="whatsapp-btn" href="https://wa.me/2348012345678?text=Hello%20Ola%20Gallery%2C%20I%20would%20like%20to%20ask%20about%20a%20drawing." target="_blank" rel="noreferrer">Chat on WhatsApp</a>
+        </div>
+        <form class="panel-form" data-contact-form>
+          <label>Name<input required name="name" type="text" placeholder="Your name" /></label>
+          <label>Email<input required name="email" type="email" placeholder="you@example.com" /></label>
+          <label>Message<textarea required name="message" rows="6" placeholder="Tell us what you are interested in"></textarea></label>
+          <button class="primary-btn" type="submit">Send message</button>
+          <p class="form-status" data-form-status></p>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <span>Ola Gallery</span>
+      <span>Original drawings and studies</span>
+      <span>hello@olagallery.art</span>
+    </footer>
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
